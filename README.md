@@ -6,7 +6,7 @@ Pooled single-cell analyses cannot tell these apart: cells from many animals are
 
 Spleen B and T cells from Tabula Muris Senis (FACS / Smart-seq2).
 
-**Final notebook:** `celldrift-12.ipynb`. Earlier numbered notebooks are kept as history.
+**Final notebook:** `celldrift-13.ipynb`. Earlier numbered notebooks are kept as history.
 
 ## Data
 
